@@ -6,7 +6,7 @@ export default function criarConta(): Guide {
         id: "criar-conta",
         title: "Como criar uma conta",
         description:
-            "Passo a passo para criar uma conta no sistema de seminários do CEFET-RJ.",
+            "Passo a passo para criar uma conta no sistema de seminários da UFCIRJ.",
         category: "usuario",
         steps: [
             {

@@ -15,7 +15,7 @@ MIN_NODE_VERSION="18"
 
 echo -e "${BLUE}"
 echo "╔═══════════════════════════════════════════════════════════════╗"
-echo "║           CEFET-RJ Seminários - Update Script                 ║"
+echo "║            UFCIRJ Seminários - Update Script                  ║"
 echo "╚═══════════════════════════════════════════════════════════════╝"
 echo -e "${NC}"
 

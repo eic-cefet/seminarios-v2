@@ -1,8 +1,8 @@
 <div align="center">
 
-# CEFET-RJ Seminários
+# UFCIRJ Seminários
 
-**A modern seminar and workshop management system for the School of Informatics & Computing (EIC) at CEFET-RJ**
+**A modern seminar and workshop management system for the School of Informatics & Computing (EIC) at UFCIRJ**
 
 [![Tests](https://github.com/eic-cefet/seminarios-v2/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/eic-cefet/seminarios-v2/actions/workflows/release.yml)
 [![codecov](https://codecov.io/gh/eic-cefet/seminarios-v2/branch/main/graph/badge.svg)](https://codecov.io/gh/eic-cefet/seminarios-v2)
@@ -262,6 +262,6 @@ Comprehensive audit trail for all database-impacting actions:
 
 <div align="center">
 
-Made with ❤️ for **CEFET-RJ EIC**
+Made with ❤️ for **UFCIRJ EIC**
 
 </div>

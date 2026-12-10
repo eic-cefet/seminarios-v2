@@ -1,6 +1,6 @@
 <div align="center">
 
-# Installing CEFET-RJ Seminários on Ubuntu + Apache2
+# Installing UFCIRJ Seminários on Ubuntu + Apache2
 
 **Complete setup guide for bare Ubuntu server with Apache2**
 
@@ -308,7 +308,7 @@ sudo nano .env
 Update `.env` with your settings:
 
 ```env
-APP_NAME="CEFET-RJ Seminários"
+APP_NAME="Seminários EIC da UFCIRJ"
 APP_ENV=production
 APP_DEBUG=false
 APP_URL=http://your-server.com/seminarios
@@ -535,6 +535,6 @@ sudo -u www-data ./update.sh
 
 <div align="center">
 
-Made with ❤️ for **CEFET-RJ EIC**
+Made with ❤️ for **UFCIRJ EIC**
 
 </div>

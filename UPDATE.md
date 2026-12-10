@@ -1,6 +1,6 @@
 <div align="center">
 
-# Updating CEFET-RJ Seminários
+# Updating UFCIRJ Seminários
 
 **Guide for updating the application to the latest version**
 
@@ -259,6 +259,6 @@ git log --oneline v1.0.0..v1.1.0
 
 <div align="center">
 
-Made with ❤️ for **CEFET-RJ EIC**
+Made with ❤️ for **UFCIRJ EIC**
 
 </div>
