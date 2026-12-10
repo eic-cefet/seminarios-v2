@@ -209,7 +209,7 @@ class CertificateService
 
         // Certificate Title
         $certificate->text(
-            'A Escola de Informática e Computação do CEFET-RJ certifica que',
+            'A Escola de Informática e Computação da UFCIRJ certifica que',
             $centerW,
             $positions['title'],
             function (FontFactory $font) use ($cp) {
@@ -230,7 +230,7 @@ class CertificateService
         $certificate->place($medal, 'top-left', $widths['medal'], $positions['medal']);
 
         // Watermark
-        $watermark = Image::read($cp.'/Watermark.png')->resize(140, 95);
+        $watermark = Image::read($cp.'/Watermark.png')->contain(140, 95, 'ffffff00');
         $certificate->place($watermark, 'top-left', $widths['watermark'], $positions['watermark']);
 
         // Digital certificate text

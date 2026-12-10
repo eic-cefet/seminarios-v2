@@ -34,6 +34,7 @@ describe('Home', () => {
     it('renders "Seminários EIC" hero', () => {
         render(<Home />);
         expect(screen.getByRole('heading', { name: /seminários eic/i })).toBeInTheDocument();
+        expect(screen.getByText('Escola de Informática e Computação da UFCIRJ')).toBeInTheDocument();
     });
 
     it('shows stats after loading', async () => {

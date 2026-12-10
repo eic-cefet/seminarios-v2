@@ -20,6 +20,7 @@ vi.mock("@shared/contexts/AuthContext", () => ({
 describe("PrivacyPolicy", () => {
     it("renders the nine LGPD subject rights (Art. 18)", () => {
         render(<PrivacyPolicy />);
+        expect(screen.getByText(/Escola de Informática e Computação \(EIC\) da UFCIRJ/)).toBeInTheDocument();
         ["confirmação", "acesso", "correção", "anonimização", "portabilidade", "eliminação", "compartilhamento", "consentimento", "revogar"]
             .forEach((keyword) => {
                 expect(screen.getAllByText(new RegExp(keyword, "i")).length).toBeGreaterThan(0);

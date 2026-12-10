@@ -21,7 +21,7 @@ export default function PrivacyPolicy() {
                         </h1>
                         <p className="mt-4 text-base leading-relaxed text-gray-600">
                             Esta política descreve como a Escola de Informática
-                            e Computação (EIC) do CEFET-RJ coleta, utiliza,
+                            e Computação (EIC) da UFCIRJ coleta, utiliza,
                             armazena e compartilha seus dados pessoais no{" "}
                             <em>Sistema de Seminários da EIC</em>, em
                             conformidade com a Lei nº 13.709/2018 (LGPD).

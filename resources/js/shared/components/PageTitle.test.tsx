@@ -1,4 +1,4 @@
-import { render } from '@testing-library/react';
+import { render, waitFor } from '@testing-library/react';
 import { HelmetProvider } from 'react-helmet-async';
 import { PageTitle } from './PageTitle';
 
@@ -17,13 +17,8 @@ describe('PageTitle', () => {
         expect(container).toBeDefined();
     });
 
-    it('constructs correct full title string', () => {
-        // Test the component's logic directly - it prepends title to suffix
+    it('sets the document title with UFCIRJ branding', async () => {
         renderWithHelmet(<PageTitle title="Tópicos" />);
-        // The component creates "Tópicos - EIC CEFET-RJ"
-        // We can verify Helmet received the right props by checking the rendered title tag
-        const titles = document.querySelectorAll('title');
-        // In jsdom + helmet-async, title may be in head or not; just verify no crash
-        expect(titles).toBeDefined();
+        await waitFor(() => expect(document.title).toBe('Tópicos - EIC UFCIRJ'));
     });
 });

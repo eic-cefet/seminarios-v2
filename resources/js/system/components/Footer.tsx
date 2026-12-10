@@ -15,7 +15,7 @@ export function Footer() {
                             Seminários EIC
                         </p>
                         <p className="mt-2 text-sm text-gray-600 break-words">
-                            Escola de Informática e Computação — CEFET-RJ
+                            Escola de Informática e Computação — UFCIRJ
                         </p>
                         <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-primary-50 px-3 py-1 text-xs font-medium text-primary-800">
                             <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-primary-600" />
@@ -59,7 +59,7 @@ export function Footer() {
 
                 <div className="mt-10 border-t border-gray-200 pt-6">
                     <p className="text-center text-xs text-gray-500 md:text-left">
-                        &copy; {currentYear} CEFET-RJ — Escola de Informática
+                        &copy; {currentYear} UFCIRJ — Escola de Informática
                         e Computação. Todos os direitos reservados.
                     </p>
                 </div>

@@ -5,7 +5,7 @@ interface PageTitleProps {
 }
 
 export function PageTitle({ title }: PageTitleProps) {
-    const fullTitle = `${title} - EIC CEFET-RJ`;
+    const fullTitle = `${title} - EIC UFCIRJ`;
 
     return (
         <Helmet>

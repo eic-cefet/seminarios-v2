@@ -34,7 +34,7 @@ export function Sidebar() {
                 </div>
                 <div>
                     <p className="font-semibold text-foreground text-sm">
-                        CEFET-RJ
+                        UFCIRJ
                     </p>
                     <p className="text-xs text-muted-foreground">Seminários</p>
                 </div>

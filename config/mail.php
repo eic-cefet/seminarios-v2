@@ -14,7 +14,7 @@ return [
     |
     */
 
-    'name' => env('MAIL_NAME', 'Sistema de Seminários da EIC/CEFET-RJ'),
+    'name' => env('MAIL_NAME', 'Sistema de Seminários da EIC/UFCIRJ'),
     'team_name' => env('MAIL_TEAM_NAME', 'Time EIC'),
     'logo_path' => env('MAIL_LOGO_URL', 'images/email-logo.png'),
     'brand_color' => env('MAIL_BRAND_COLOR', '#354f87'),

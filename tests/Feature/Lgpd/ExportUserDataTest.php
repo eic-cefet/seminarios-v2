@@ -31,6 +31,14 @@ it('uploads the ZIP to S3 and emails a signed URL', function () {
         ->and($request->expires_at)->not->toBeNull();
 
     Storage::disk('s3')->assertExists($request->file_path);
+    $zip = new ZipArchive;
+    expect($zip->open(Storage::disk('s3')->path($request->file_path)))->toBeTrue();
+    try {
+        expect($zip->getFromName('README.txt'))->toContain('Sistema de Seminários da EIC / UFCIRJ');
+    } finally {
+        $zip->close();
+    }
+
     Mail::assertQueued(ReportReady::class, fn ($mail) => $mail->hasTo($user->email));
     Queue::assertPushed(DeleteS3FileJob::class);
     expect(AuditLog::where('event_name', AuditEvent::DataExportDelivered->value)->exists())->toBeTrue();

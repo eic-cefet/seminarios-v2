@@ -73,7 +73,7 @@ export default function Home() {
                                 Seminários EIC
                             </h1>
                             <p className="mx-auto mt-4 max-w-2xl text-lg text-primary-100">
-                                Escola de Informática e Computação do CEFET-RJ
+                                Escola de Informática e Computação da UFCIRJ
                             </p>
                             <p className="mx-auto mt-2 max-w-2xl text-primary-200">
                                 Participe de apresentações e workshops sobre

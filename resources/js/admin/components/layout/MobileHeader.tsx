@@ -36,7 +36,7 @@ export function MobileHeader() {
                     </div>
                     <div>
                         <p className="font-semibold text-foreground text-sm">
-                            CEFET-RJ
+                            UFCIRJ
                         </p>
                     </div>
                 </div>

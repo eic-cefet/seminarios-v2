@@ -60,14 +60,16 @@ it('returns robots.txt with an absolute sitemap url', function () {
 });
 
 it('sets pt-BR lang and proper title on public shell', function () {
+    $this->withoutVite();
     $response = $this->get('/');
 
     $response->assertSuccessful()
         ->assertSee('<html lang="pt-BR">', false)
-        ->assertSee('<title>Seminários EIC do CEFET-RJ</title>', false);
+        ->assertSee('<title>Seminários EIC da UFCIRJ</title>', false);
 });
 
 it('marks admin shell as noindex', function () {
+    $this->withoutVite();
     $response = $this->get('/admin');
 
     $response->assertSuccessful()
