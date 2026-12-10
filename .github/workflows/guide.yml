@@ -16,7 +16,8 @@ concurrency:
 jobs:
   generate:
     name: Generate & Deploy Guide
-    runs-on: ubuntu-latest
+    # Keep guide screenshots on a supported Playwright image.
+    runs-on: ubuntu-24.04
     services:
       mysql:
         image: mysql:8.0
