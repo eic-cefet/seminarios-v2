@@ -32,10 +32,10 @@ describe('Footer', () => {
         expect(screen.getByRole('link', { name: /^cookies$/i })).toHaveAttribute('href', '/preferencias-de-cookies');
     });
 
-    it('renders copyright with current year and "CEFET-RJ"', () => {
+    it('renders copyright with current year and "UFCIRJ"', () => {
         render(<Footer />);
 
-        expect(screen.getByText(/2026 CEFET-RJ/)).toBeInTheDocument();
+        expect(screen.getByText(/2026 UFCIRJ/)).toBeInTheDocument();
         expect(screen.getAllByText(/Escola de Informática e Computação/).length).toBeGreaterThan(0);
     });
 });

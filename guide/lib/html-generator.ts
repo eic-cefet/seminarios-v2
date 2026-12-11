@@ -147,7 +147,7 @@ function sidebarHtml(guides: Guide[], activeId?: string): string {
 
     return `
     <nav class="sidebar">
-      <h1><a href="/index.html" style="color: inherit; text-decoration: none;">Guia - CEFET-RJ Seminários</a></h1>
+      <h1><a href="/index.html" style="color: inherit; text-decoration: none;">Guia - Seminários EIC da UFCIRJ</a></h1>
       <h2>Administrador</h2>
       ${adminGuides.map(renderLink).join("\n      ")}
       <h2>Usuário</h2>
@@ -167,7 +167,7 @@ function pageHtml(
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(title)} - Guia CEFET-RJ Seminários</title>
+  <title>${escapeHtml(title)} - Guia de Seminários EIC da UFCIRJ</title>
   <style>${css()}</style>
 </head>
 <body>
@@ -203,7 +203,7 @@ export function generateIndexPage(guides: Guide[]): string {
     };
 
     const content = `
-    <h1>Guia de Uso — CEFET-RJ Seminários</h1>
+    <h1>Guia de Uso — Seminários EIC da UFCIRJ</h1>
     <p class="description">Documentação interativa com capturas de tela de todos os fluxos do sistema.</p>
 
     <h2 style="margin-top: 32px; margin-bottom: 4px; font-size: 20px;">Guias do Administrador</h2>

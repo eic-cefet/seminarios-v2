@@ -136,7 +136,7 @@ class UserDataExportService
         $dpo = config('lgpd.encarregado.email', 'lgpd@eic-seminarios.com');
 
         return <<<TXT
-Exportação de dados pessoais — Sistema de Seminários da EIC / CEFET-RJ
+Exportação de dados pessoais — Sistema de Seminários da EIC / UFCIRJ
 
 Titular: {$user->name} ({$user->email})
 Data da exportação: {$exportedAt}

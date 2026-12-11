@@ -35,7 +35,7 @@ return [
          */
         'description' => is_file(resource_path('docs/external-api-getting-started.md'))
             ? file_get_contents(resource_path('docs/external-api-getting-started.md'))
-            : 'External API for programmatic access to the CEFET-RJ Seminários system. Authenticate using a Bearer token (`sk-...`) provided by an administrator.',
+            : 'External API for programmatic access to the UFCIRJ Seminários system. Authenticate using a Bearer token (`sk-...`) provided by an administrator.',
     ],
 
     /*

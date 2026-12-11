@@ -79,6 +79,9 @@ describe('CertificateGenerated Mail', function () {
         $rendered = (new CertificateGenerated($registration, 'certs/body-test.pdf'))->render();
 
         expect($rendered)
+            ->toContain('Sistema de Seminários da EIC/UFCIRJ Logo')
+            ->toContain(url('images/email-logo.png'))
+            ->toContain('Seminários EIC da UFCIRJ. Todos os direitos reservados.')
             ->toContain('Parabéns por sua participação na apresentação')
             ->toContain('que ocorreu em 15/06/2024')
             ->not->toContain('participação no seminário')

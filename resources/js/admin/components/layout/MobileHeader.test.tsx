@@ -21,9 +21,9 @@ describe('MobileHeader', () => {
         expect(screen.getByText('EIC')).toBeInTheDocument();
     });
 
-    it('renders the CEFET-RJ title', () => {
+    it('renders the UFCIRJ title', () => {
         render(<MobileHeader />);
-        expect(screen.getByText('CEFET-RJ')).toBeInTheDocument();
+        expect(screen.getByText('UFCIRJ')).toBeInTheDocument();
     });
 
     it('renders the menu toggle button with sr-only text', () => {

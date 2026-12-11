@@ -120,7 +120,7 @@ describe('GET /api/external/docs.json', function () {
         $response = $this->getJson('/api/external/docs.json');
         $response->assertSuccessful();
         $description = data_get($response->json(), 'info.description', '');
-        expect($description)->toContain('Getting Started')
+        expect($description)->toContain('Getting Started', 'UFCIRJ')
             ->and($description)->toContain('Authentication')
             ->and($description)->toContain('Pagination')
             ->and($description)->toContain('Sparse Fieldsets')

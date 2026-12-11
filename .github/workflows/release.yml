@@ -50,7 +50,8 @@ jobs:
     name: Backend Tests
     needs: gate
     if: needs.gate.outputs.fast_track != 'true'
-    runs-on: ubuntu-latest
+    # Match the Playwright runner used for PR backend tests.
+    runs-on: ubuntu-24.04
     services:
       mysql:
         image: mysql:8.0

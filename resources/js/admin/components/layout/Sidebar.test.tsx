@@ -35,9 +35,9 @@ describe('Sidebar', () => {
         expect(screen.getByText('EIC')).toBeInTheDocument();
     });
 
-    it('renders the CEFET-RJ title', () => {
+    it('renders the UFCIRJ title', () => {
         render(<Sidebar />);
-        expect(screen.getByText('CEFET-RJ')).toBeInTheDocument();
+        expect(screen.getByText('UFCIRJ')).toBeInTheDocument();
     });
 
     it('renders the Seminarios subtitle', () => {

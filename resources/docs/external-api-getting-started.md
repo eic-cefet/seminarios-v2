@@ -1,4 +1,4 @@
-# Getting Started — CEFET-RJ Seminários External API
+# Getting Started — UFCIRJ Seminários External API
 
 Programmatic access to seminars, workshops, users, speaker data, locations, and seminar types. JSON over HTTPS, bearer-token authenticated, versioned at `/v1`.
 

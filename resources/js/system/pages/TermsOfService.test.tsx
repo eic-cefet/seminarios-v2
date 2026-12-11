@@ -20,6 +20,8 @@ vi.mock("@shared/contexts/AuthContext", () => ({
 describe("TermsOfService", () => {
     it("renders the main sections", () => {
         render(<TermsOfService />);
+        expect(screen.getByText("UFCIRJ · EIC")).toBeInTheDocument();
+        expect(screen.getByText(/marca pertencem à UFCIRJ/)).toBeInTheDocument();
         ["aceitação", "cadastro", "conduta", "propriedade", "limitação", "lei aplicável"]
             .forEach((k) => expect(screen.getAllByText(new RegExp(k, "i")).length).toBeGreaterThan(0));
     });

@@ -38,7 +38,7 @@ class ExternalSpeakerDataController extends Controller
         ]);
     }
 
-    #[BodyParameter('institution', description: 'Speaker institution or affiliation', type: 'string', example: 'CEFET-RJ')]
+    #[BodyParameter('institution', description: 'Speaker institution or affiliation', type: 'string', example: 'UFCIRJ')]
     #[BodyParameter('description', description: 'Speaker biography (Markdown supported)', type: 'string', example: 'Professor of distributed systems with 10+ years of research experience.')]
     public function update(ExternalSpeakerDataUpdateRequest $request, User $user): JsonResponse
     {

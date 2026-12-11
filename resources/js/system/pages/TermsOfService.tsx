@@ -12,7 +12,7 @@ export default function TermsOfService() {
                 <header className="border-b border-gray-200 bg-gradient-to-b from-primary-50 to-white">
                     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
                         <p className="text-xs font-semibold uppercase tracking-wider text-primary-700">
-                            CEFET-RJ · EIC
+                            UFCIRJ · EIC
                         </p>
                         <h1 className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                             Termos de Uso
@@ -76,7 +76,7 @@ export default function TermsOfService() {
                             <p className="text-base leading-relaxed text-gray-700">
                                 O conteúdo apresentado nas apresentações pertence
                                 a seus respectivos autores. O sistema e sua
-                                marca pertencem ao CEFET-RJ. Certificados
+                                marca pertencem à UFCIRJ. Certificados
                                 emitidos comprovam presença e carga horária e
                                 podem ser verificados publicamente.
                             </p>

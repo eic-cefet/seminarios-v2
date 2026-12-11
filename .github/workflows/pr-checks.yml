@@ -105,7 +105,8 @@ jobs:
     name: Tests & Coverage (95%)
     needs: [checklist, gate]
     if: needs.gate.outputs.fast_track != 'true'
-    runs-on: ubuntu-latest
+    # Keep Playwright on a supported image while ubuntu-latest moves forward.
+    runs-on: ubuntu-24.04
     services:
       mysql:
         image: mysql:8.0
